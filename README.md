@@ -1,25 +1,14 @@
-<!--
-  ============================================================
-  SARAVANA A — GitHub Profile README
-  How to use:
-  1. Create a PUBLIC repository named exactly: Sarav-ai
-  2. Add this file as README.md in that repository.
-  3. Replace the commented placeholders near the bottom with
-     your real education, projects and links, then uncomment them.
-  ============================================================
--->
-
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=700&size=40&duration=4000&pause=600&color=14B8A6&center=true&vCenter=true&width=900&height=70&lines=Hi%2C+I%27m+Saravana+A+%F0%9F%91%8B;Exploring+the+world+of+AI;Turning+curiosity+into+code" alt="Hi, I'm Saravana A" />
+<img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=700&size=40&duration=4000&pause=600&color=14B8A6&center=true&vCenter=true&width=900&height=70&lines=Hi%2C+I%27m+Saravana+A+%F0%9F%91%8B;Aspiring+AI+Engineer;Building+AI+that+helps+people" alt="Hi, I'm Saravana A" />
 
-<img src="https://img.shields.io/badge/AI_Explorer-0F172A?style=for-the-badge&logo=openai&logoColor=14B8A6" alt="AI Explorer" />
-<img src="https://img.shields.io/badge/Problem_Solver-0F172A?style=for-the-badge&logo=target&logoColor=F59E0B" alt="Problem Solver" />
-<img src="https://img.shields.io/badge/Lifelong_Learner-0F172A?style=for-the-badge&logo=bookstack&logoColor=38BDF8" alt="Lifelong Learner" />
+<img src="https://img.shields.io/badge/Aspiring_AI_Engineer-0F172A?style=for-the-badge&logo=openai&logoColor=14B8A6" alt="Aspiring AI Engineer" />
+<img src="https://img.shields.io/badge/AI_%26_Data_Science-0F172A?style=for-the-badge&logo=databricks&logoColor=38BDF8" alt="AI and Data Science" />
+<img src="https://img.shields.io/badge/Chennai%2C_India-0F172A?style=for-the-badge&logo=googlemaps&logoColor=F59E0B" alt="Chennai, India" />
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&multiline=true&width=850&height=110&lines=Learning+by+building%2C+one+project+at+a+time.;Small+steps+every+day+compound+into+big+skills.;Code.+Create.+Improve.+Repeat." alt="Learning by building" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&multiline=true&width=850&height=110&lines=Turning+data+into+decisions+that+matter.;Learning+by+building%2C+one+project+at+a+time.;Code.+Create.+Improve.+Repeat." alt="Turning data into decisions" />
 
 <br/>
 
@@ -34,16 +23,18 @@
 
 ## 🌊 About Me
 
-I'm **Saravana A**, a curious developer who enjoys understanding how technology works — and then building something with it. My GitHub is where I document that journey: experiments, projects, and the lessons that come with them.
+I'm **Saravana A**, a B.Tech student in **Artificial Intelligence and Data Science** at **Rajalakshmi Engineering College**, Chennai (Batch of 2027). I'm passionate about using AI and data to solve problems that genuinely matter — especially in healthcare, where the right prediction at the right time can save resources, and lives.
 
 ```python
 class Saravana:
     def __init__(self):
         self.name = "Saravana A"
-        self.username = "Sarav-ai"
-        self.interests = ["Artificial Intelligence", "Software Development", "Problem Solving"]
+        self.education = "B.Tech in Artificial Intelligence & Data Science"
+        self.college = "Rajalakshmi Engineering College, Chennai"
+        self.batch = "2023 – 2027"
+        self.interests = ["Artificial Intelligence", "Data Science"]
+        self.goal = ["AI Engineer", "Data Analyst"]
         self.mindset = "Stay curious. Build consistently. Improve daily."
-        self.currently = "Learning, experimenting and building in public"
 
     def motto(self):
         return "Every expert was once a beginner who refused to give up."
@@ -51,9 +42,9 @@ class Saravana:
 
 ### ✨ What drives me
 
-- 🧠 **Curiosity first** — I like asking *how* and *why* before accepting *what*
+- 🧠 **AI with purpose** — I want intelligent systems that solve real human problems
+- 📊 **Data tells a story** — hidden patterns in data can prevent tomorrow's problems
 - 🛠️ **Build to learn** — real projects teach more than passive watching
-- 🎯 **Consistency over intensity** — steady daily progress beats occasional marathons
 - 🤝 **Open to collaboration** — good ideas grow faster when shared
 
 ---
@@ -62,9 +53,9 @@ class Saravana:
 
 <div align="center">
 
-| 🤖 Artificial Intelligence | 💻 Software Development | 🧩 Problem Solving |
+| 🤖 Artificial Intelligence | 📈 Data Science | 🏥 AI for Healthcare |
 | :---: | :---: | :---: |
-| Exploring how intelligent systems learn, reason and assist people | Writing clean, practical code that solves real problems | Breaking big challenges into small, solvable pieces |
+| Building intelligent systems that learn from data and assist decisions | Finding patterns, forecasting outcomes and turning data into insight | Applying AI where it matters most — smarter, safer healthcare |
 
 </div>
 
@@ -72,11 +63,9 @@ class Saravana:
 
 ## 🧰 Toolbox
 
-<!-- TODO: Add/remove badges so this matches the tools you actually use.
-     Badge format: https://img.shields.io/badge/NAME-COLOR?style=for-the-badge&logo=LOGO&logoColor=white -->
-
 <div align="center">
 
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
@@ -87,40 +76,41 @@ class Saravana:
 
 ---
 
-## 🚀 What I'm Working On
+## 🚀 Featured Project
 
-- 🔭 Building projects that turn ideas into working software
-- 🤖 Exploring Artificial Intelligence and its real-world applications
-- 📈 Strengthening my programming and problem-solving skills
-- 📝 Documenting what I learn, right here on GitHub
+### 🩸 AI-Driven Blood Inventory Optimisation and Multi-Hospital Distribution Recommendation Using Explainable AI
 
-<!--
-  ============================================================
-  FEATURED PROJECTS — uncomment and fill in when ready.
-  Replace PROJECT-NAME with your repository name and write
-  one honest line about what it does.
+*Fighting blood shortage and wastage with transparent, trustworthy AI*
 
-## 🌟 Featured Projects
+Hospitals face two opposite problems with blood: **shortage**, when patients need blood that isn't available, and **wastage**, when stored blood expires unused. My project tackles both.
 
-| Project | What it does |
-| --- | --- |
-| [**Project Name**](https://github.com/Sarav-ai/PROJECT-NAME) | One-line description of the project |
-| [**Project Name**](https://github.com/Sarav-ai/PROJECT-NAME) | One-line description of the project |
+- 📈 **Forecasting demand** — analysing historical data to predict future blood requirements before a crisis hits
+- 🔄 **Multi-hospital recommendations** — suggesting redistribution of surplus blood to hospitals that need it most
+- ⏳ **Expiry monitoring** — continuously tracking inventory and expiry dates so units get used in time, not wasted
+- 🔍 **Explainable AI** — every recommendation comes with reasoning, so hospital staff can trust and verify the system's decisions
 
-  ============================================================
--->
+> The goal: the right blood, at the right hospital, at the right time — with less shortage and less wastage.
+
+---
+
+## 🔭 What I'm Working On
+
+- 🤖 Deepening my Python skills for AI and data science
+- 🏥 Building AI solutions for real healthcare challenges
+- 📊 Strengthening data analysis and forecasting techniques
+- 🎯 Preparing for roles as an **AI Engineer** / **Data Analyst**
 
 ---
 
 ## 🗺️ My Roadmap
 
 ```text
-  NOW              NEXT               LATER
-   │                │                  │
-   ▼                ▼                  ▼
- Build strong    Ship real AI      Contribute, collaborate
- fundamentals →  powered projects → and grow with the
-                 & share them       developer community
+  NOW                 NEXT                  LATER
+   │                   │                     │
+   ▼                   ▼                     ▼
+ Final-year B.Tech   Ship more AI          AI Engineer /
+ AI & Data Science → projects & share  →   Data Analyst
+ (2023 – 2027)       them in public        building impact
 ```
 
 ---
@@ -142,23 +132,16 @@ class Saravana:
 
 ## 🤝 Let's Connect
 
-I'm always happy to connect with fellow learners, developers and anyone building something interesting. Feel free to explore my repositories, open an issue, or start a conversation.
+I'm always happy to connect with fellow learners, developers and anyone building something interesting — and I'm open to internship and entry-level opportunities in AI and data science.
 
 <div align="center">
 
 <a href="https://github.com/Sarav-ai">
   <img src="https://img.shields.io/badge/GitHub-Sarav--ai-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
-
-<!--
-  Add your other links here when ready, for example:
-  <a href="https://www.linkedin.com/in/YOUR-PROFILE">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:YOUR-EMAIL">
-    <img src="https://img.shields.io/badge/Email-Reach_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
--->
+<a href="mailto:asaravana114@gmail.com">
+  <img src="https://img.shields.io/badge/Email-asaravana114%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
 
 </div>
 
